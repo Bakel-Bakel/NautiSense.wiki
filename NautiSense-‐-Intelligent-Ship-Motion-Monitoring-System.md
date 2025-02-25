@@ -1,7 +1,7 @@
 By
 **Bakel Bakel Begededum, Paul Zambrano, Pedro Henrique de melo Estrella**
 
-# OVERVIEW
+## OVERVIEW
 The NautiSense Project short form of Nautical Sense aims to develop a system for sensing and monitoring ship motions in waves. When a ship is bring under large motions due to the incoming waves, it experiences six types of motion: heave, surge, sway, roll, pitch and yaw. Rogue seas can amplify these motions, potentially leading to instability. If the roll angle exceeds the ship’s stability limits, it risks capsizing, passengers and crew safety, depending on the wave direction. 
 When this happen, the system will use statistical methods to define the seaway by it’s spectrum, which indicates the amplitudes to it’s motions; heave, roll, and pitch motions to assess the impact of different wave headings on a ship’s stability and crew safety. Key parameters such as RMS (Root Mean Square), RAO (Response Amplitude Operator), and MSI (Motion Sickness Incidence) will be used to determine:
 Resonance conditions that may cause excessive rolling.
