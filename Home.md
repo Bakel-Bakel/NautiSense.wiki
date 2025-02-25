@@ -1,12 +1,24 @@
-By
 **Bakel Bakel Begededum, Paul Zambrano, Pedro Henrique de melo Estrella**
 
-## OVERVIEW
-The NautiSense Project short form of Nautical Sense aims to develop a system for sensing and monitoring ship motions in waves. When a ship is bring under large motions due to the incoming waves, it experiences six types of motion: heave, surge, sway, roll, pitch and yaw. Rogue seas can amplify these motions, potentially leading to instability. If the roll angle exceeds the ship’s stability limits, it risks capsizing, passengers and crew safety, depending on the wave direction. 
-When this happen, the system will use statistical methods to define the seaway by it’s spectrum, which indicates the amplitudes to it’s motions; heave, roll, and pitch motions to assess the impact of different wave headings on a ship’s stability and crew safety. Key parameters such as RMS (Root Mean Square), RAO (Response Amplitude Operator), and MSI (Motion Sickness Incidence) will be used to determine:
-Resonance conditions that may cause excessive rolling.
-Safe sailing speeds based on wave direction and motion response.
-Dangerous onboard areas where crew members are at risk of motion sickness due to ship movements.
+# 🚢 NautiSense - Intelligent Ship Motion Monitoring System 🌊
+
+![info2](https://github.com/user-attachments/assets/d47aee9a-44ab-42da-9dde-f4ff9a033642)
+
+
+## [Overview](Overview)
+
+
+![1](https://github.com/user-attachments/assets/9789f0d8-2e50-42dd-b1fe-b5f10b2d3e76)
+
+Picture of Beam Waves on a ship
+
+When this happen, the system will use statistical methods to define the seaway by it’s spectrum, which indicates the amplitudes to it’s motions; heave, roll, and pitch motions to assess the impact of different wave headings on a ship’s stability and crew safety. 
+Key parameters such as RMS (Root Mean Square), RAO (Response Amplitude Operator), and MSI (Motion Sickness Incidence) will be used to determine:
+
+1. Resonance conditions that may cause excessive rolling.
+2. Safe sailing speeds based on wave direction and motion response.
+3. Dangerous onboard areas where crew members are at risk of motion sickness due to ship movements.
+
 Deliverables:
 1. Hardware System:
 a. Towing Tank
