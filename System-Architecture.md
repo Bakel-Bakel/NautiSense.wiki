@@ -13,3 +13,8 @@
 
 ## Nautisense System Hardware
 ![circuit_image (1)](https://github.com/user-attachments/assets/0d66cb4b-9f6c-43a3-8246-b0408573fcbb)
+
+Full System
+![circuit_image (2)](https://github.com/user-attachments/assets/5c41885d-7183-484e-983e-33c41a89686f)
+
+
