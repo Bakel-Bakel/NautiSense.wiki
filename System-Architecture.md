@@ -1,6 +1,8 @@
 # Flow Charts
 ![image](https://github.com/user-attachments/assets/684d9c2a-251a-4d9e-84a1-d22c819a5312)
 
+![image](https://github.com/user-attachments/assets/5339b9ec-d826-4dcc-a5c8-ff52a9e2f01f)
+
 ![System FlowChart](https://github.com/user-attachments/assets/b8211e05-ab99-457f-868b-a110e7643ef9)
 
 # Hardware Connections
