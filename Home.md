@@ -3,6 +3,8 @@
 Developed by **Bakel Bakel Begededum**, **Paul Zambrano**, and **Pedro Henrique de Melo Estrella**,  
 **NautiSense** (short for *“Nautical Sense”*) is an intelligent real-time ship motion monitoring system designed for continuous measurement, analysis, and optional blockchain logging of a vessel’s dynamic behavior.
 
+![info2](https://github.com/user-attachments/assets/d47aee9a-44ab-42da-9dde-f4ff9a033642)
+
 This system captures critical vessel movements such as:
 
 - ⚓ **Heave** (vertical displacement)
